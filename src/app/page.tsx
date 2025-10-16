@@ -127,7 +127,7 @@ export default function Home() {
   }
 
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center bg-background md:p-4">
+    <main className="flex min-h-screen flex-col items-center justify-center bg-background p-0">
       <div className="w-full max-w-sm rounded-none md:rounded-3xl bg-card shadow-2xl space-y-4 p-4 h-full md:h-auto md:max-h-[95vh]">
         <div className="h-28 flex items-end justify-end rounded-lg p-4 overflow-hidden">
           <p className={`font-light text-primary break-all text-right ${getResponsiveFontSize()}`}>
