@@ -127,14 +127,14 @@ export default function Home() {
   }
 
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center bg-background p-0">
-      <div className="w-full max-w-sm rounded-none md:rounded-3xl bg-card shadow-2xl space-y-4 p-4 md:p-4 h-full md:h-auto md:max-h-[95vh] flex flex-col justify-end">
+    <main className="flex h-screen flex-col items-center justify-center bg-background p-0">
+      <div className="w-full max-w-sm rounded-none md:rounded-3xl bg-card shadow-2xl space-y-4 p-0 md:p-4 h-full md:h-auto md:max-h-[95vh] flex flex-col justify-end">
         <div className="h-28 flex items-end justify-end rounded-lg p-4 overflow-hidden">
           <p className={`font-light text-primary break-all text-right ${getResponsiveFontSize()}`}>
             {displayValue}
           </p>
         </div>
-        <div className="grid grid-cols-4 gap-3">
+        <div className="grid grid-cols-4 gap-3 p-4">
           <CalculatorButton variant="destructive" onClick={clearAll}>AC</CalculatorButton>
           <CalculatorButton variant="destructive" onClick={toggleSign}>+/-</CalculatorButton>
           <CalculatorButton variant="destructive" onClick={inputPercent}>%</CalculatorButton>
